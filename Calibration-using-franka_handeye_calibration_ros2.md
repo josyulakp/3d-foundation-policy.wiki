@@ -12,7 +12,7 @@ ros2 launch franka_handeye_calibration_ros2 calibrate.launch.py
 
 If we are not able to get the aruco poses run:
 ```bash
-ros2 run ros2_aruco aruco_node --ros-args -p image_topic:=/camera/camera/color/image_raw --ros-args -p camera_info_topic:=<find_topic>
+ros2 run ros2_aruco aruco_node --ros-args -p image_topic:=/camera/camera/color/image_raw --ros-args -p camera_info_topic:=/camera/camera/color/camera_info
 ```
 
 Now , a GUI will be displayed to collect calibration data
