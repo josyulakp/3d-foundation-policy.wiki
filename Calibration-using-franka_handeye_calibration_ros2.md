@@ -22,6 +22,6 @@ Now , a GUI will be displayed to collect calibration data
 
 -> Default
 
-### Eye in hand
+### Eye in hand(wrist)
 
 -> change the value in the GUI.
